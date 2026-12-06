@@ -1,0 +1,11 @@
+bin/
+obj/
+data/
+*.log
+TestResults/
+**/bin/
+**/obj/
+
+# Local agent configuration
+/AGENTS.md
+/.agent/
